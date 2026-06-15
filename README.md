@@ -1,24 +1,31 @@
 # FODMAP Food Classification using Hugging Face Vision Models
 
-## Project Overview
+## Descripción general del proyecto
 
-This project presents a comparative evaluation of pre-trained computer vision models from the Hugging Face ecosystem for the automatic classification of foods according to their FODMAP content.
+Este proyecto presenta una evaluación comparativa de modelos de visión artificial preentrenados del ecosistema Hugging Face para la clasificación automática de alimentos según su contenido de FODMAP.
 
-The objective is to identify the model that provides the best balance between predictive performance and computational efficiency for image classification tasks related to nutritional decision support.
+El objetivo es identificar el modelo que ofrece el mejor equilibrio entre rendimiento predictivo y eficiencia computacional para tareas de clasificación de imágenes relacionadas con el apoyo a la toma de decisiones nutricionales.
 
+--
+
+## Planteamiento del problema
+
+Las personas que siguen una dieta baja en FODMAP a menudo tienen dificultades para identificar si un alimento pertenece a la categoría de alto o bajo contenido en FODMAP.
+
+Este proyecto explora el uso de técnicas de aprendizaje profundo y aprendizaje por transferencia para automatizar este proceso de clasificación utilizando imágenes de alimentos.
 ---
 
-## Problem Statement
+## Planteamiento del problema
 
-Individuals following a low-FODMAP diet often face difficulties identifying whether a food belongs to the High FODMAP or Low FODMAP category.
+Las personas que siguen una dieta baja en FODMAP a menudo tienen dificultades para identificar si un alimento pertenece a la categoría de alto o bajo contenido en FODMAP.
 
-This project explores the use of deep learning and transfer learning techniques to automate this classification process using images of food items.
+Este proyecto explora el uso de técnicas de aprendizaje profundo y aprendizaje por transferencia para automatizar este proceso de clasificación mediante imágenes de alimentos.
 
 ---
 
 ## Dataset
 
-The dataset contains images categorized into two classes:
+El conjunto de datos contiene imágenes categorizadas en dos clases:
 
 * High FODMAP
 * Low FODMAP
@@ -51,7 +58,7 @@ data/dataset_description.md
 
 ## Hugging Face Models Evaluated
 
-The following pre-trained models were selected and evaluated:
+Se seleccionaron y evaluaron los siguientes modelos preentrenados:
 
 | Model         | Hugging Face Identifier        |
 | ------------- | ------------------------------ |
@@ -61,9 +68,9 @@ The following pre-trained models were selected and evaluated:
 
 ---
 
-## Evaluation Metrics
+## Métricas de evaluación
 
-The following metrics were used:
+Se utilizaron las siguientes métricas:
 
 * Accuracy
 * Precision
@@ -73,7 +80,7 @@ The following metrics were used:
 
 ---
 
-## Experimental Results
+## Resultados experimentales
 
 | Model         | Accuracy | Precision | Recall | F1-Score | Latency (ms) |
 | ------------- | -------: | --------: | -----: | -------: | -----------: |
@@ -83,7 +90,7 @@ The following metrics were used:
 
 ---
 
-## Recommended Model
+## Modelo recomendado
 
 ### ViT Base
 
@@ -93,9 +100,9 @@ Model:
 google/vit-base-patch16-224
 ```
 
-### Selection Rationale
+### Justificación de la selección
 
-ViT Base achieved:
+ViT Base alcanzado:
 
 * Highest Accuracy
 * Highest Precision
@@ -103,11 +110,10 @@ ViT Base achieved:
 * Highest F1-Score
 * Competitive inference latency
 
-These results indicate the best balance between predictive performance and operational efficiency.
-
+Estos resultados indican el mejor equilibrio entre rendimiento predictivo y eficiencia operativa.
 ---
 
-## Repository Structure
+## Estructura del repositorio
 
 ```text
 fodmap-huggingface-vision/
@@ -132,7 +138,7 @@ fodmap-huggingface-vision/
 
 ---
 
-## Execution Environment
+## Entorno de ejecución
 
 * Kaggle Notebook
 * GPU Tesla T4
@@ -150,22 +156,25 @@ pip install -r requirements.txt
 
 ---
 
-## Running the Project
+## Ejecución del proyecto
 
-1. Download the dataset.
-2. Open the notebook:
+1. Descargue el conjunto de datos.
 
-   * notebooks/FODMAP_HuggingFace_Vision_Comparison.ipynb
-3. Execute all notebook cells.
-4. Review generated metrics and comparison tables.
-5. Export results to CSV.
+2. Abra el cuaderno:
 
----
+* notebooks/FODMAP_HuggingFace_Vision_Comparison.ipynb
+3. Ejecute todas las celdas del cuaderno.
 
-## Conclusions
+4. Revise las métricas generadas y las tablas de comparación.
 
-This study demonstrates the applicability of Hugging Face computer vision models to food classification tasks.
+5. Exporte los resultados a CSV.
 
-Among the evaluated architectures, ViT Base achieved the best overall performance, providing the most favorable trade-off between classification accuracy and inference speed.
+--
 
-The results suggest that Vision Transformers are a promising alternative for future nutritional assistance and health-related image classification applications.
+## Conclusiones
+
+Este estudio demuestra la aplicabilidad de los modelos de visión artificial Hugging Face a tareas de clasificación de alimentos.
+
+Entre las arquitecturas evaluadas, ViT Base logró el mejor rendimiento general, ofreciendo el equilibrio más favorable entre precisión de clasificación y velocidad de inferencia.
+
+Los resultados sugieren que Vision Transformers es una alternativa prometedora para futuras aplicaciones de clasificación de imágenes relacionadas con la asistencia nutricional y la salud.
