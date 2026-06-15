@@ -1,0 +1,13 @@
+transformers==4.44.2
+datasets==2.21.0
+accelerate==0.33.0
+evaluate==0.4.2
+
+torch==2.5.1
+torchvision==0.20.1
+
+scikit-learn==1.5.1
+pandas==2.2.2
+numpy==1.26.4
+pillow==10.4.0
+matplotlib==3.9.2

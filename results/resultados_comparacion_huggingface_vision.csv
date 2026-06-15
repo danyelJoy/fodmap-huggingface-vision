@@ -1,0 +1,4 @@
+modelo,hugging_face_model,accuracy,precision,recall,f1_score,latencia_promedio_ms
+ViT Base,google/vit-base-patch16-224,0.635,0.6369397759103641,0.635,0.6351916681253281,40.55642127990723
+ConvNeXT Tiny,facebook/convnext-tiny-224,0.61,0.6268,0.61,0.604090909090909,1140.9561967849731
+DeiT Base,facebook/deit-base-patch16-224,0.575,0.5829741379310345,0.575,0.5725381779884149,40.36578178405762
